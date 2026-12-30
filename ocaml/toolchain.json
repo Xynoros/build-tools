@@ -1,0 +1,5 @@
+{
+  "ocaml": "5.5.2",
+  "dune": "3.25.0",
+  "opamRepository": "039fbab2f84a0055df2c0ff06cf9aed26749572a"
+}
